@@ -12,16 +12,8 @@ import pyautogui, keyboard
 
 screen_size = ImageGrab.grab().size
 
-keyboard.wait('p')
-# Capture unfilled cells
-cursor_position = pyautogui.position()
-# Unfilled 1 
-unfilled_var_1 = ImageGrab.grab().getpixel((cursor_position))
-print(unfilled_var_1)
+# Light unfilled square (170, 215, 81)
+unfilled_sq_color_1 = (170, 215, 81)
 
-keyboard.wait('p')
-# Capture unfilled cells
-cursor_position = pyautogui.position()
-# Unfilled 2
-unfilled_var_2 = ImageGrab.grab().getpixel((cursor_position))
-print(unfilled_var_2)
+# Dark unfilled square (162, 209, 73)
+unfilled_sq_color_2 = (162, 209, 73)
