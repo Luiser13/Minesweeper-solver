@@ -49,7 +49,8 @@ open_empty_sq_color_light: 'open_empty_light', open_empty_sq_color_dark: 'open_e
 # while not solved and not stuck
 ## screenshot
 ## reason cells
-## list all clicks to be made: if 0 then terminate with: stuck if mines to be found, solved if all mines found
+## list all clicks to be made: 
+###if 0 then terminate with: stuck if mines to be found, solved if all mines found
 ## execute clicks
 
 
@@ -74,8 +75,8 @@ def update_state(board_state):
 
     for i, row in enumerate(coords):
         for j, (x,y) in enumerate(row):
-            # Add padding 5 to secure scanning the number
-            samples=[(x, y), (x, y+5), (x, y-5), (x+5, y), (x-5, y)]
+            # Add padding 2 to secure scanning the number
+            samples=[(x, y), (x, y+2), (x, y-2), (x+2, y), (x-2, y)]
             int_samples = [(int(x), int(y)) for (x,y) in samples]
 
             for sample in int_samples:
@@ -88,11 +89,10 @@ def update_state(board_state):
                 
                 if board_state[i][j] == 0:
                     board_state[i][j] = 'no matches'
-
                 
-                #Print to a txt file for debugging
-                with open("board_state.txt", "w") as f:
-                    for row in board_state:
-                        f.write(str(row) + "\n")
+    # Print to a txt file for debugging
+    with open("board_state.txt", "w") as f:
+        for row in board_state:
+            f.write(str(row) + "\n")
 
 update_state(board_state)

@@ -3,20 +3,16 @@ from PIL import ImageGrab
 
 keyboard.wait("p")
 current_pos = pyautogui.position()
-color = ImageGrab.grab().getpixel(current_pos)
-print(color)
+color_1 = ImageGrab.grab().getpixel(current_pos)
+print(color_1)
 
 keyboard.wait("p")
 current_pos = pyautogui.position()
-color = ImageGrab.grab().getpixel(current_pos)
-print(color)
+color_2 = ImageGrab.grab().getpixel(current_pos)
+print(color_2)
 
 keyboard.wait("p")
 current_pos = pyautogui.position()
-color = ImageGrab.grab().getpixel(current_pos)
-print(color)
+color_3 = ImageGrab.grab().getpixel(current_pos)
+print(color_3)
 
-keyboard.wait("p")
-current_pos = pyautogui.position()
-color = ImageGrab.grab().getpixel(current_pos)
-print(color)
