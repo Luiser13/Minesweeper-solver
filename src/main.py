@@ -10,8 +10,11 @@ import pyautogui, keyboard
 ## list all clicks to be made: if 0 then terminate with: stuck if mines to be found, solved if all mines found
 ## execute clicks
 
+# Board is 18x14 with 40 bombs
 top_left_corner = (614, 333)
 bottom_right_corner = (1287, 855)
+
+# Cells are 37x37 pixels
 
 # Light unfilled square (170, 215, 81)
 unfilled_sq_color_light = (170, 215, 81)
